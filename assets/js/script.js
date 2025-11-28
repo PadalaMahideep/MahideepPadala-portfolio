@@ -143,3 +143,13 @@ for (let i = 0; i < navigationLinks.length; i++) {
     }
   });
 }
+
+
+window.addEventListener("load", () => {
+  const avatar = document.getElementById("avatarBox");
+
+  avatar.classList.add("auto-animate");
+  setTimeout(() => {
+    avatar.classList.remove("auto-animate");
+  }, 1000);
+});
